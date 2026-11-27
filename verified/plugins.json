@@ -1,121 +1,1022 @@
 [
   {
-    "id": "MultiMoviesProvider",
-    "name": "MultiMovies",
-    "description": "High-speed Bollywood, Hindi Dubbed, and Hollywood dual audio movies & series",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
-    "sha256": "sha256-3a7d8fddcd4b1fd8713e6f731218a216a81b50b291c9451369b483c010aa6161",
-    "version": 54,
+    "id": "DailymotionProvider",
+    "name": "DailymotionProvider",
+    "description": "Watch content from Dailymotion",
+    "source_url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.cs3",
+    "sha256": "",
+    "version": 4,
     "api_version": 4,
     "category": "movies",
-    "languages": ["hi", "en"],
-    "tv_types": ["Movie", "TvSeries"],
-    "file_size_kb": 141,
+    "format": "cs3",
+    "repo_origin": "cloudstream_official",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Others"
+    ],
+    "file_size_kb": 11,
     "verified": true,
     "status": "active"
   },
   {
-    "id": "HiAnime",
-    "name": "HiAnime",
-    "description": "Comprehensive anime catalog with sub & dub streams from hianime.to",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
-    "sha256": "sha256-1609c760b708dc134a4af28731061986d718c12e0e52bf563b112e9a728cfa38",
+    "id": "InternetArchiveProvider",
+    "name": "InternetArchiveProvider",
+    "description": "Watch content from the Internet Archive at archive.org",
+    "source_url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.cs3",
+    "sha256": "",
     "version": 1,
     "api_version": 4,
+    "category": "movies",
+    "format": "cs3",
+    "repo_origin": "cloudstream_official",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Others"
+    ],
+    "file_size_kb": 27,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "InvidiousProvider",
+    "name": "InvidiousProvider",
+    "description": "Watch content from any invidious instance",
+    "source_url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InvidiousProvider.cs3",
+    "sha256": "",
+    "version": 9,
+    "api_version": 4,
+    "category": "movies",
+    "format": "cs3",
+    "repo_origin": "cloudstream_official",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Others"
+    ],
+    "file_size_kb": 13,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "TwitchProvider",
+    "name": "TwitchProvider",
+    "description": "Watch livestreams from Twitch",
+    "source_url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.cs3",
+    "sha256": "",
+    "version": 2,
+    "api_version": 4,
+    "category": "movies",
+    "format": "cs3",
+    "repo_origin": "cloudstream_official",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Live"
+    ],
+    "file_size_kb": 15,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "YoutubeProvider",
+    "name": "YoutubeProvider",
+    "description": "Watch Youtube in Cloudstream",
+    "source_url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3",
+    "sha256": "",
+    "version": 1,
+    "api_version": 4,
+    "category": "series",
+    "format": "cs3",
+    "repo_origin": "cloudstream_official",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Other",
+      "Live",
+      "TvSeries"
+    ],
+    "file_size_kb": 13,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AllMovieLandProvider",
+    "name": "AllMovieLandProvider",
+    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
+    "sha256": "",
+    "version": 25,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries",
+      "Cartoon"
+    ],
+    "file_size_kb": 123,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Anichi",
+    "name": "Anichi",
+    "description": "AllManga/Mkissa Source",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
+    "sha256": "",
+    "version": 29,
+    "api_version": 4,
     "category": "anime",
-    "languages": ["en", "ja"],
-    "tv_types": ["Anime", "OVA", "AnimeMovie"],
-    "file_size_kb": 91,
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 238,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Anikage",
+    "name": "Anikage",
+    "description": "Anikage verified scraper (anime)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
+    "sha256": "",
+    "version": 8,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 99,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AniKoto",
+    "name": "AniKoto",
+    "description": "AniKoto",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniKoto.cs3",
+    "sha256": "",
+    "version": 7,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "file_size_kb": 119,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Anilight",
+    "name": "Anilight",
+    "description": "Anilight Anime Provider",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
+    "sha256": "",
+    "version": 4,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 133,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animeav1",
+    "name": "Animeav1",
+    "description": "(Mexican) Anime Extension",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
+    "sha256": "",
+    "version": 10,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "mx"
+    ],
+    "tv_types": [
+      "Movie",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "file_size_kb": 153,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AnimeCloud",
+    "name": "AnimeCloud",
+    "description": "German (Lang) Anime",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeCloud.cs3",
+    "sha256": "",
+    "version": 11,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "de"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 104,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AnimeDekhoProvider",
+    "name": "AnimeDekhoProvider",
+    "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
+    "sha256": "",
+    "version": 73,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "file_size_kb": 194,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animedubhindi",
+    "name": "Animedubhindi",
+    "description": "Anime in Multi Lang",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
+    "sha256": "",
+    "version": 9,
+    "api_version": 4,
+    "category": "anime_hindi",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "file_size_kb": 126,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animekhor",
+    "name": "Animekhor",
+    "description": "Anime and Movies includes (Donghuaword)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
+    "sha256": "",
+    "version": 13,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "zh"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime"
+    ],
+    "file_size_kb": 90,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animenosub",
+    "name": "Animenosub",
+    "description": "Anime and Movies",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
+    "sha256": "",
+    "version": 12,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "file_size_kb": 120,
     "verified": true,
     "status": "active"
   },
   {
     "id": "AnimePahe",
     "name": "AnimePahe",
-    "description": "Efficient compressed anime streams with low data consumption",
+    "description": "Animes (SUB/DUB)",
     "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
-    "sha256": "sha256-f39e2fc245042e933ec91da01e74b8f105e7ba80e6e4b6706c8f6aaaa754f592",
-    "version": 39,
+    "sha256": "",
+    "version": 62,
     "api_version": 4,
     "category": "anime",
-    "languages": ["en", "ja"],
-    "tv_types": ["Anime", "OVA"],
-    "file_size_kb": 117,
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 242,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animesalt",
+    "name": "Animesalt",
+    "description": "Anime/Cartoon in Hindi",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
+    "sha256": "",
+    "version": 18,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "file_size_kb": 115,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Animexin",
+    "name": "Animexin",
+    "description": "Anime and Movies",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
+    "sha256": "",
+    "version": 25,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "file_size_kb": 156,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AniPm",
+    "name": "AniPm",
+    "description": "AniPm - Watch Anime Online Free",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
+    "sha256": "",
+    "version": 1,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "file_size_kb": 146,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AniSnatch",
+    "name": "AniSnatch",
+    "description": "AniSnatch - Watch Anime Online Free",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
+    "sha256": "",
+    "version": 2,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "file_size_kb": 159,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "AniVortex",
+    "name": "AniVortex",
+    "description": "AniVortex — Anime, movies & TV series streaming",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
+    "sha256": "",
+    "version": 16,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Anime",
+      "AnimeMovie",
+      "OVA",
+      "TvSeries",
+      "Movie"
+    ],
+    "file_size_kb": 239,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Aniworld",
+    "name": "Aniworld",
+    "description": "Include: Serienstream (Login Required under Extension Settings)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
+    "sha256": "",
+    "version": 23,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "de"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 191,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Anizone",
+    "name": "Anizone",
+    "description": "Anizone.to streams latest anime content in multiple language.",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
+    "sha256": "",
+    "version": 16,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 147,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "BanglaPlex",
+    "name": "BanglaPlex",
+    "description": "BanglaPlex",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3",
+    "sha256": "",
+    "version": 8,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "bn"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 89,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Chikianimation",
+    "name": "Chikianimation",
+    "description": "English anime and donghua from chikianimation.com",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
+    "sha256": "",
+    "version": 2,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "zh"
+    ],
+    "tv_types": [
+      "AnimeMovie",
+      "Anime"
+    ],
+    "file_size_kb": 118,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Cinefreak",
+    "name": "Cinefreak",
+    "description": "Bangla/Hindi Movies/Series",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
+    "sha256": "",
+    "version": 26,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "bn"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "file_size_kb": 282,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Cinemacity",
+    "name": "Cinemacity",
+    "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
+    "sha256": "",
+    "version": 32,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 204,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Coflix",
+    "name": "Coflix",
+    "description": "Movies,Series and Anime French Extension ",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
+    "sha256": "",
+    "version": 20,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "fr"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 113,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Comix",
+    "name": "Comix",
+    "description": "Comix — Read Manga, Manhwa, and Comics directly in CloudStream with custom reader.",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Comix.cs3",
+    "sha256": "",
+    "version": 8,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Others",
+      "Anime"
+    ],
+    "file_size_kb": 183,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Desicinemas",
+    "name": "Desicinemas",
+    "description": "Contains BollyZone",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
+    "sha256": "",
+    "version": 19,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 110,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "DudeFilms",
+    "name": "DudeFilms",
+    "description": "Watch Movies & TvSeries (Multi-Lang)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
+    "sha256": "",
+    "version": 14,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 144,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "FourKHDHub",
+    "name": "FourKHDHub",
+    "description": "4K Movies Extension by HDHUB4U",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
+    "sha256": "",
+    "version": 41,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 137,
     "verified": true,
     "status": "active"
   },
   {
     "id": "HDhub4u",
     "name": "HDhub4u",
-    "description": "Direct Indian theatrical releases, South Indian Hindi dubbed & 1080p web series",
+    "description": "HDhub4u verified scraper (anime)",
     "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
-    "sha256": "sha256-a8e13d203258cef18070700428dbf43058392b6be1c5de477ac2031d71c4256e",
-    "version": 55,
+    "sha256": "",
+    "version": 57,
     "api_version": 4,
-    "category": "movies",
-    "languages": ["hi", "te", "ta"],
-    "tv_types": ["Movie", "TvSeries"],
-    "file_size_kb": 119,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 153,
     "verified": true,
     "status": "active"
   },
   {
-    "id": "AnimeDekhoProvider",
-    "name": "AnimeDekho (Hindi Dub)",
-    "description": "Dedicated Hindi dubbed anime releases (Dragon Ball, Naruto, One Piece)",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-    "sha256": "sha256-75f365b027ea358a04683fa4d7b0588a21b118cb80424f404ce3be0597d29e24",
-    "version": 70,
+    "id": "HiAnime",
+    "name": "HiAnime",
+    "description": "HiAnime verified scraper (anime)",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
+    "sha256": "",
+    "version": 2,
     "api_version": 4,
     "category": "anime",
-    "languages": ["hi"],
-    "tv_types": ["Anime"],
-    "file_size_kb": 110,
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime",
+      "OVA"
+    ],
+    "file_size_kb": 124,
     "verified": true,
     "status": "active"
   },
   {
-    "id": "FourKHDHub",
-    "name": "4KHDHub",
-    "description": "Pristine 4K UHD Remuxes & WEB-DL streams for international releases",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
-    "sha256": "sha256-9d324be9e4b77f804fc903cfeb07eb4431835928d3632abdbf6a4e320d3f82cb",
-    "version": 12,
+    "id": "MovieBoxProvider",
+    "name": "MovieBoxProvider",
+    "description": "Multi Language Movies and Series Provider",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
+    "sha256": "",
+    "version": 45,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 265,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "MultiMoviesProvider",
+    "name": "MultiMoviesProvider",
+    "description": "Indian Multi-language HD Provider",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
+    "sha256": "",
+    "version": 55,
+    "api_version": 4,
+    "category": "movies_and_series",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "file_size_kb": 181,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "SuperStream",
+    "name": "SuperStream",
+    "description": "SuperStream (Retrieve the cookie using Login with Google to properly utilize SuperStream.",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
+    "sha256": "",
+    "version": 44,
+    "api_version": 4,
+    "category": "anime",
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "file_size_kb": 247,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "Topcartoons",
+    "name": "Topcartoons",
+    "description": "Top Cartoon",
+    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
+    "sha256": "",
+    "version": 5,
     "api_version": 4,
     "category": "movies",
-    "languages": ["en"],
-    "tv_types": ["Movie"],
-    "file_size_kb": 106,
+    "format": "cs3",
+    "repo_origin": "phisher",
+    "languages": [
+      "hi"
+    ],
+    "tv_types": [
+      "Cartoon"
+    ],
+    "file_size_kb": 79,
     "verified": true,
     "status": "active"
   },
   {
-    "id": "TorraStream",
-    "name": "TorraStream (4K Torrent)",
-    "description": "Sequential torrent stream caching engine for high-bitrate playback",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
-    "sha256": "sha256-5541bf63674c53c077b02c0c7d42cf38f9ce18f67e5bb947beab40e87d00f7e4",
-    "version": 18,
-    "api_version": 4,
-    "category": "torrent",
-    "languages": ["en"],
-    "tv_types": ["Torrent", "Movie"],
-    "file_size_kb": 252,
+    "id": "eu.kanade.tachiyomi.animeextension.all.animeonsen",
+    "name": "AnimeOnsen (Aniyomi)",
+    "description": "High-speed Aniyomi extension for AnimeOnsen with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-all.animeonsen-v16.12.apk",
+    "sha256": "",
+    "version": 12,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "all"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
     "verified": true,
     "status": "active"
   },
   {
-    "id": "StremioX",
-    "name": "StremioX Addon Gateway",
-    "description": "Multi-provider Stremio addon resolver for verified community torrent streams",
-    "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
-    "sha256": "sha256-2dbfa96bdf2c3eebf6fc6f059bc4ae3c43452d3a3bb08d2ae407eeefae60da08",
-    "version": 8,
-    "api_version": 4,
-    "category": "torrent",
-    "languages": ["en"],
-    "tv_types": ["Torrent"],
-    "file_size_kb": 210,
+    "id": "eu.kanade.tachiyomi.animeextension.all.animeworldindia",
+    "name": "AnimeWorld India (Aniyomi)",
+    "description": "High-speed Aniyomi extension for AnimeWorld India with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-all.animeworldindia-v14.25.apk",
+    "sha256": "",
+    "version": 25,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "all"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "eu.kanade.tachiyomi.animeextension.en.animepahe",
+    "name": "AnimePahe (Aniyomi)",
+    "description": "High-speed Aniyomi extension for AnimePahe with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-en.animepahe-v16.59.apk",
+    "sha256": "",
+    "version": 59,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "eu.kanade.tachiyomi.animeextension.en.aniwave",
+    "name": "AniWave (Unoriginal) (Aniyomi)",
+    "description": "High-speed Aniyomi extension for AniWave (Unoriginal) with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-en.aniwave-v16.15.apk",
+    "sha256": "",
+    "version": 15,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "eu.kanade.tachiyomi.animeextension.en.aniwaves",
+    "name": "AniWaves.ru (Aniyomi)",
+    "description": "High-speed Aniyomi extension for AniWaves.ru with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-en.aniwaves-v16.7.apk",
+    "sha256": "",
+    "version": 7,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "eu.kanade.tachiyomi.animeextension.en.kickassanime",
+    "name": "KickAssAnime (Aniyomi)",
+    "description": "High-speed Aniyomi extension for KickAssAnime with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-en.kickassanime-v14.64.apk",
+    "sha256": "",
+    "version": 64,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "en"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "eu.kanade.tachiyomi.animeextension.it.animeworld",
+    "name": "ANIMEWORLD.tv (Aniyomi)",
+    "description": "High-speed Aniyomi extension for ANIMEWORLD.tv with sub/dub streams",
+    "source_url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/apk/aniyomi-it.animeworld-v16.62.apk",
+    "sha256": "",
+    "version": 62,
+    "api_version": 1,
+    "category": "anime",
+    "format": "aniyomi_apk",
+    "repo_origin": "yuzono_anime",
+    "languages": [
+      "it"
+    ],
+    "tv_types": [
+      "Anime"
+    ],
+    "file_size_kb": 310,
     "verified": true,
     "status": "active"
   }
