@@ -1,0 +1,10 @@
+{
+  "name": "cinedrop-plugins",
+  "version": "1.0.0",
+  "description": "CineDrop Curated Whitelist & SHA256 Integrity Registry",
+  "scripts": {
+    "test": "node tools/audit-whitelist.js"
+  },
+  "author": "manoj214336 <manoj8688848515@gmail.com>",
+  "license": "MIT"
+}

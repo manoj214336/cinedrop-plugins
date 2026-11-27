@@ -1,0 +1,26 @@
+name: Automated Plugin Whitelist Integrity Audit
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    - cron: '0 4 * * *' # Every 24 hours at 4:00 AM UTC
+  workflow_dispatch:
+
+jobs:
+  audit-plugins:
+    name: Audit Upstream Plugin SHA-256 Hashes & Safety Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run Whitelist Verification Suite
+        run: node tools/audit-whitelist.js
