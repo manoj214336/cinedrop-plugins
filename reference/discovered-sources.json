@@ -1,0 +1,991 @@
+{
+  "generatedAt": "2026-11-29T07:12:55.913Z",
+  "note": "Reference-only SFW non-torrent baseUrls for authoring pure .js extensions. No APKs downloaded.",
+  "count": 164,
+  "sources": [
+    {
+      "name": "AnimeOnsen",
+      "lang": "all",
+      "baseUrl": "https://www.animeonsen.xyz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeWorld India",
+      "lang": "all",
+      "baseUrl": "https://anime-world.co",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeXin",
+      "lang": "all",
+      "baseUrl": "https://animexin.dev",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AniZone",
+      "lang": "all",
+      "baseUrl": "https://anizone.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "ChineseAnime",
+      "lang": "all",
+      "baseUrl": "https://www.chineseanime.in",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Debrid Index",
+      "lang": "all",
+      "baseUrl": "https://torrentio.strem.fun",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Google Drive",
+      "lang": "all",
+      "baseUrl": "https://drive.google.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kartoons",
+      "lang": "all",
+      "baseUrl": "https://kartoons.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LMAnime",
+      "lang": "all",
+      "baseUrl": "https://lmanime.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "StreamingUnity (Movie)",
+      "lang": "en",
+      "baseUrl": "https://streamingunity.fun",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "StreamingUnity (Tv)",
+      "lang": "en",
+      "baseUrl": "https://streamingunity.fun",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Torbox",
+      "lang": "all",
+      "baseUrl": "https://api.torbox.app",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime4Up",
+      "lang": "ar",
+      "baseUrl": "https://w1.anime4up.rest",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "أنمي بالكوم",
+      "lang": "ar",
+      "baseUrl": "https://animeblkom.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animeiat",
+      "lang": "ar",
+      "baseUrl": "https://api.animeiat.co/v1",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeLek",
+      "lang": "ar",
+      "baseUrl": "https://animelek.me",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animerco",
+      "lang": "ar",
+      "baseUrl": "https://zeta.animerco.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "ArabAnime",
+      "lang": "ar",
+      "baseUrl": "https://www.arabanime.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "عرب سيد",
+      "lang": "ar",
+      "baseUrl": "https://m.asd.homes",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Asia2TV",
+      "lang": "ar",
+      "baseUrl": "https://ww1.asia2tv.pw",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "سيما ليك",
+      "lang": "ar",
+      "baseUrl": "https://m.cimaleek.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Egy Dead",
+      "lang": "ar",
+      "baseUrl": "https://egydead.space",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "فاصل اعلاني",
+      "lang": "ar",
+      "baseUrl": "https://www.faselhds.biz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Okanime",
+      "lang": "ar",
+      "baseUrl": "https://www.okanime.xyz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "توك توك سينما",
+      "lang": "ar",
+      "baseUrl": "https://tuktukhd.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WIT ANIME",
+      "lang": "ar",
+      "baseUrl": "https://witanime.cyou",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "FilmiFen",
+      "lang": "bg",
+      "baseUrl": "https://filmifen.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime-Stream",
+      "lang": "de",
+      "baseUrl": "https://anime-stream.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeToast",
+      "lang": "de",
+      "baseUrl": "https://www.animetoast.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AniWorld",
+      "lang": "de",
+      "baseUrl": "https://aniworld.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "FilmPalast",
+      "lang": "de",
+      "baseUrl": "https://filmpalast.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kinoking",
+      "lang": "de",
+      "baseUrl": "https://kinoking.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kool",
+      "lang": "de",
+      "baseUrl": "https://www.kool.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Moflix-Stream",
+      "lang": "de",
+      "baseUrl": "https://moflix-stream.xyz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Movie4k",
+      "lang": "de",
+      "baseUrl": "https://movie4k.stream",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Serienstream",
+      "lang": "de",
+      "baseUrl": "https://serienstream.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AniList",
+      "lang": "en",
+      "baseUrl": "https://anilist.co",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeGG",
+      "lang": "en",
+      "baseUrl": "https://www.animegg.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeKhor",
+      "lang": "en",
+      "baseUrl": "https://animekhor.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeParadise",
+      "lang": "en",
+      "baseUrl": "https://www.animeparadise.moe",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeTake",
+      "lang": "en",
+      "baseUrl": "https://animetake.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AsiaFlix",
+      "lang": "en",
+      "baseUrl": "https://asiaflix.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AV1Encodes",
+      "lang": "en",
+      "baseUrl": "https://av1encodes.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "DonghuaStream",
+      "lang": "en",
+      "baseUrl": "https://donghuastream.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kayoanime",
+      "lang": "en",
+      "baseUrl": "https://kayoanime.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "KickAssAnime",
+      "lang": "en",
+      "baseUrl": "https://kaa.lt",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "KimoiTV",
+      "lang": "en",
+      "baseUrl": "https://kimoitv.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LuciferDonghua",
+      "lang": "en",
+      "baseUrl": "https://luciferdonghua.in",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Movies Mod",
+      "lang": "en",
+      "baseUrl": "https://moviesmod.zone",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "My Running Man",
+      "lang": "en",
+      "baseUrl": "https://www.myrunningman.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "123Anime",
+      "lang": "en",
+      "baseUrl": "https://123animehub.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "UHD Movies",
+      "lang": "en",
+      "baseUrl": "https://uhdmovies.ceo",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "UniqueStream",
+      "lang": "en",
+      "baseUrl": "https://anime.uniquestream.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WcoAnimeDub",
+      "lang": "en",
+      "baseUrl": "https://www.wcoanimedub.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WcoAnimeSub",
+      "lang": "en",
+      "baseUrl": "https://www.wcoanimesub.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WcoForever",
+      "lang": "en",
+      "baseUrl": "https://www.wcoforever.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Wcofun",
+      "lang": "en",
+      "baseUrl": "https://www.wcoflix.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WCOStream",
+      "lang": "en",
+      "baseUrl": "https://www.wcostream.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "WcoTv",
+      "lang": "en",
+      "baseUrl": "https://www.wco.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeAv1",
+      "lang": "es",
+      "baseUrl": "https://animeav1.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeBum",
+      "lang": "es",
+      "baseUrl": "https://www.animebum.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeLatinoHD",
+      "lang": "es",
+      "baseUrl": "https://www.animelatinohd.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeMovil",
+      "lang": "es",
+      "baseUrl": "https://animemeow.xyz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animenix",
+      "lang": "es",
+      "baseUrl": "https://animenix.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeOnline.Ninja",
+      "lang": "es",
+      "baseUrl": "https://ww3.animeonline.ninja",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeYT.es",
+      "lang": "es",
+      "baseUrl": "https://animeyt.es",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AsiaLiveAction",
+      "lang": "es",
+      "baseUrl": "https://asialiveaction.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "az-animex",
+      "lang": "es",
+      "baseUrl": "https://www.az-animex.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "BeatZ Anime",
+      "lang": "es",
+      "baseUrl": "https://www.beatz-anime.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Cine24h",
+      "lang": "es",
+      "baseUrl": "https://cine24h.online",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "CineCalidad",
+      "lang": "es",
+      "baseUrl": "https://www.cinecalidad.ec",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Cineplus123",
+      "lang": "es",
+      "baseUrl": "https://cineplus123.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Cuevana3Eu",
+      "lang": "es",
+      "baseUrl": "https://wv3.cuevana3.eu",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Cuevana3Ch",
+      "lang": "es",
+      "baseUrl": "https://ww1.cuevana3.ch",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "DeTodo Peliculas",
+      "lang": "es",
+      "baseUrl": "https://detodopeliculas.nu",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Doramasflix",
+      "lang": "es",
+      "baseUrl": "https://doramasflix.in",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Doramasyt",
+      "lang": "es",
+      "baseUrl": "https://www.doramasyt.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "EnNovelas",
+      "lang": "es",
+      "baseUrl": "https://l.ennovelas-tv.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "EstrenosDoramas",
+      "lang": "es",
+      "baseUrl": "https://estrenosdoramas.es",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "FanPelis",
+      "lang": "es",
+      "baseUrl": "https://fanpelis.la",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "FlixLatam",
+      "lang": "es",
+      "baseUrl": "https://flixlatam.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Gnula",
+      "lang": "es",
+      "baseUrl": "https://gnula.life",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Hackstore",
+      "lang": "es",
+      "baseUrl": "https://www.hackstore.fo",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "HomeCine",
+      "lang": "es",
+      "baseUrl": "https://homecine.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Jkanime",
+      "lang": "es",
+      "baseUrl": "https://jkanime.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Katanime",
+      "lang": "es",
+      "baseUrl": "https://katanime.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LACartoons",
+      "lang": "es",
+      "baseUrl": "https://www.lacartoons.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LaMovie",
+      "lang": "es",
+      "baseUrl": "https://la.movie",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Latanime",
+      "lang": "es",
+      "baseUrl": "https://latanime.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LegionAnime",
+      "lang": "es",
+      "baseUrl": "https://legionanime.club/api",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "LocoPelis",
+      "lang": "es",
+      "baseUrl": "https://www.locopelis.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "MetroSeries",
+      "lang": "es",
+      "baseUrl": "https://www3.seriesmetro.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "MhdFlix",
+      "lang": "es",
+      "baseUrl": "https://ww1.mhdflix.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "MonosChinos",
+      "lang": "es",
+      "baseUrl": "https://monoschinos.st",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "MundoDonghua",
+      "lang": "es",
+      "baseUrl": "https://www.mundodonghua.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Pandrama",
+      "lang": "es",
+      "baseUrl": "https://pandrama.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "PelisForte",
+      "lang": "es",
+      "baseUrl": "https://www2.pelisforte.se",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "PelisPlusHD",
+      "lang": "es",
+      "baseUrl": "https://pelisplushd.bz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "PelisPlusPh",
+      "lang": "es",
+      "baseUrl": "https://www.pelisplushd.la",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "PelisPlusTo",
+      "lang": "es",
+      "baseUrl": "https://tioplus.app",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "SeriesKao",
+      "lang": "es",
+      "baseUrl": "https://serieskao.top",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "SoloLatino",
+      "lang": "es",
+      "baseUrl": "https://sololatino.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Tiodonghua.com",
+      "lang": "es",
+      "baseUrl": "https://anime.tiodonghua.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "VerAni.me",
+      "lang": "es",
+      "baseUrl": "https://verani.me",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "VerAnimes",
+      "lang": "es",
+      "baseUrl": "https://wwv.veranimes.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "VerPelisTop",
+      "lang": "es",
+      "baseUrl": "https://www1.verpelis.top",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "VerSeriesOnline",
+      "lang": "es",
+      "baseUrl": "https://www.verseriesonline.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "zeroanime",
+      "lang": "es",
+      "baseUrl": "https://www4.zeroanime.xyz",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Zonaleros",
+      "lang": "es",
+      "baseUrl": "https://www.zona-leros.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime-Sama",
+      "lang": "fr",
+      "baseUrl": "https://anime-sama.to",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeVostFr",
+      "lang": "fr",
+      "baseUrl": "https://animevostfr.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "EmpireStreaming",
+      "lang": "fr",
+      "baseUrl": "https://empire-stream.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "French Anime",
+      "lang": "fr",
+      "baseUrl": "https://french-anime.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "HDS",
+      "lang": "fr",
+      "baseUrl": "https://on1.hds.quest",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "JetAnime",
+      "lang": "fr",
+      "baseUrl": "https://ssl.jetanimes.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "MyKdrama",
+      "lang": "fr",
+      "baseUrl": "https://mykdrama.co",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "OtakuFR",
+      "lang": "fr",
+      "baseUrl": "https://otakufr.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Vostfree",
+      "lang": "fr",
+      "baseUrl": "https://vostfree.ws",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Wiflix",
+      "lang": "fr",
+      "baseUrl": "https://flemmix.run",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeIndo",
+      "lang": "id",
+      "baseUrl": "https://animeindo.skin",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kuramanime",
+      "lang": "id",
+      "baseUrl": "https://v8.kuramanime.tel",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Kuronime",
+      "lang": "id",
+      "baseUrl": "https://tv1.kuronime.vip",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "NeoNime",
+      "lang": "id",
+      "baseUrl": "https://neonime.ink",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "NimeGami",
+      "lang": "id",
+      "baseUrl": "https://nimegami.id",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Oploverz",
+      "lang": "id",
+      "baseUrl": "https://oploverz.site",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "OtakuDesu",
+      "lang": "id",
+      "baseUrl": "https://otakudesu.blog",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Samehadaku",
+      "lang": "id",
+      "baseUrl": "https://v2.samehadaku.how",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeSaturn",
+      "lang": "it",
+      "baseUrl": "https://animesaturn.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeUnity",
+      "lang": "it",
+      "baseUrl": "https://animeunity.cx",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "ANIMEWORLD.tv",
+      "lang": "it",
+      "baseUrl": "https://www.animeworld.ac",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AniPlay",
+      "lang": "it",
+      "baseUrl": "https://aniplay.co",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Toonitalia",
+      "lang": "it",
+      "baseUrl": "https://toonitalia.green",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "VVVVID",
+      "lang": "it",
+      "baseUrl": "https://www.vvvvid.it",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Aniweek",
+      "lang": "ko",
+      "baseUrl": "https://aniweek.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "desu-online",
+      "lang": "pl",
+      "baseUrl": "https://desu-online.pl",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime Fire",
+      "lang": "pt-BR",
+      "baseUrl": "https://animefire.one",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animeito",
+      "lang": "pt-BR",
+      "baseUrl": "https://animesonline.io",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animes Digital",
+      "lang": "pt-BR",
+      "baseUrl": "https://animesdigital.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "BetterAnimeIo",
+      "lang": "pt-BR",
+      "baseUrl": "https://betteranime.io",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Dattebayo BR",
+      "lang": "pt-BR",
+      "baseUrl": "https://www.dattebayo-br.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Donghua no Sekai",
+      "lang": "pt-BR",
+      "baseUrl": "https://donghuanosekai.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Doramogo",
+      "lang": "pt-BR",
+      "baseUrl": "https://doramogo.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Fun Anime TV",
+      "lang": "pt-BR",
+      "baseUrl": "https://betterclass.click",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeGO.studio",
+      "lang": "ru",
+      "baseUrl": "https://animego.studio",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animevost",
+      "lang": "ru",
+      "baseUrl": "https://animevost.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animevost Mirror",
+      "lang": "ru",
+      "baseUrl": "https://v13.vost.pw",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Jutsu TV",
+      "lang": "ru",
+      "baseUrl": "https://jutsu.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "HDRezka",
+      "lang": "ru",
+      "baseUrl": "https://hdrezka.me",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "YummyAnime",
+      "lang": "ru",
+      "baseUrl": "https://ru.yummyani.me",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AnimeBalkan",
+      "lang": "sr",
+      "baseUrl": "https://animebalkan.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime Srbija",
+      "lang": "sr",
+      "baseUrl": "https://www.animesrbija.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Animeler",
+      "lang": "tr",
+      "baseUrl": "https://animeler.pw",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anizm",
+      "lang": "tr",
+      "baseUrl": "https://anizm.net",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "AsyaAnimeleri",
+      "lang": "tr",
+      "baseUrl": "https://asyaanimeleri.top",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "TRAnimeCI",
+      "lang": "tr",
+      "baseUrl": "https://tranimaci.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "TR Anime Izle",
+      "lang": "tr",
+      "baseUrl": "https://www.tranimeizle.io",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "UAKino",
+      "lang": "uk",
+      "baseUrl": "https://uakino.best",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "UFDub",
+      "lang": "uk",
+      "baseUrl": "https://ufdub.com/anime",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "Anime1.me",
+      "lang": "zh-hant",
+      "baseUrl": "https://anime1.me",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "次元城动漫",
+      "lang": "zh",
+      "baseUrl": "https://www.cycani.org",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "爱壹帆",
+      "lang": "zh",
+      "baseUrl": "https://www.iyf.tv",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "泥视频",
+      "lang": "zh",
+      "baseUrl": "https://www.nivod.cc",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "稀饭动漫",
+      "lang": "zh",
+      "baseUrl": "https://anime.xifanacg.com",
+      "repoOrigin": "yuzono"
+    },
+    {
+      "name": "小宝影院",
+      "lang": "zh",
+      "baseUrl": "https://ibaotv.com",
+      "repoOrigin": "yuzono"
+    }
+  ]
+}

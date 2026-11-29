@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert');
-const { BANNED_CATEGORIES } = require('./verify-plugin.js');
+const BANNED_CATEGORIES = ['hentai', '18+', 'adult', 'nsfw', 'erotica', 'porn', 'ecchi_hardcore'];
 
 const MANIFEST_PATH = path.resolve(__dirname, '../verified/plugins.json');
 
